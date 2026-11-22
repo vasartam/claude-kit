@@ -1,5 +1,14 @@
 # Computer use (управление экраном) в приложении
 
+## Telegram Desktop: быстрые приёмы
+
+- Открыть чат с ботом или человеком без поиска — `Start-Process "tg://resolve?domain=<ник>"`.
+- Отправить картинку (например, аватарку в BotFather `/setuserpic`) без файлового диалога: положить
+  в буфер из PowerShell (`[System.Windows.Forms.Clipboard]::SetImage([System.Drawing.Image]::FromFile(…))`),
+  в поле сообщения Ctrl+V → в окне «Отправить изображение» нажать «Отправить».
+- Окно Telegram то и дело уходит назад («desktop shell is frontmost») — перед каждой пачкой действий
+  `open_application`.
+
 ## Прячет все окна не из списка
 
 Перед каждым снимком инструмент `mcp__computer-use__*` на Windows **сворачивает (прячет) все окна
