@@ -52,6 +52,9 @@
   пока жива сессия (`claude-desktop-restart.md`). Настройка «Connect new sessions to Remote
   Control» подключает только запущенные сессии; спящую (после перезапуска приложения)
   `set_remote_control` не включает: «requires an active session. Send a message first».
+- Пока владелец ведёт сессию с телефона, `start_session` отказывает («The user is working over
+  Remote Control, and this turn can't start that session»): не просить его сесть за компьютер, а
+  предложить сделать здесь. *Почему:* 20.11.2026 владелец с телефона: «Ну тогда сделай в этой сессии».
 - Разбудить спящую сессию и вывести её на телефон: из обычной сессии `send_message` («ответь
   «Ок», ничего не делай»), сразу `set_remote_control` — on. Замер 08.10.2026: холодный старт
   сессии с контекстом 92k — 5-часовой лимит Max не сдвинулся с 2 %; процесс сессии ~300 МБ
